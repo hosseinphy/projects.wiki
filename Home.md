@@ -5,5 +5,5 @@
 ### Numerical modelling of microstructure evolution and the solidification behaviour of alloys produced using Selective Laser Melting (SLM) techniques.
 
 ### Published papers [Google scholar](https://scholar.google.com/citations?hl=en&user=UypsLd8AAAAJ)
-### Simulation movies [Sim_movie]("https://github.com/hosseinphy/projects/blob/main/Stochastic_combustion_PSD_lowQ.mov")
+### Simulation movies [sims](https://github.com/hosseinphy/projects/blob/main/Stochastic_combustion_PSD_lowQ.mov)
 
